@@ -1,0 +1,14 @@
+{
+  "name": "agentic-engineering-workflow",
+  "version": "1.0.0",
+  "description": "Run a modular simulation, validation, and quotation workflow with a JSON API and an exportable audit trail.",
+  "scripts": {
+    "start": "node server.mjs",
+    "capture": "node capture.mjs"
+  },
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
